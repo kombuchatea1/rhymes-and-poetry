@@ -1,5 +1,5 @@
 ---
-title: 'Loving So Deeply: A Haiku on Recognizing Love'
+title: 'Loving So Deeply: A Haiku About Recognizing Love'
 description: A haiku on the rarest kind of love — the kind that feels like recognition,
   not introduction. Three lines for a feeling that defies explanation.
 pubDate: 2021-08-09
@@ -9,12 +9,12 @@ tags:
 - haiku
 - love poem
 - romantic poetry
-- recognition
 - soulmate
-- reflective verse
+- recognition
+- love haiku
 heroImageAlt: Two figures standing close in soft light, evoking a sense of deep, familiar
   love
-seoOptimizedAt: '2026-07-01'
+seoOptimizedAt: '2026-11-28'
 ---
 
 A haiku. The whole shape of one of the rarest feelings, in three lines.
