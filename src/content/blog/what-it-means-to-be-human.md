@@ -1,5 +1,5 @@
 ---
-title: 'What It Means to Be Human: A Poem on Giving'
+title: 'A Poem on Giving: What It Means to Be Human'
 description: A reflective poem on giving when you didn't feel like it — and the quiet
   surprise of what an unselfish gesture shows you about yourself.
 pubDate: 2021-09-10
@@ -8,11 +8,11 @@ category: community
 tags:
 - reflective poem
 - giving
-- human connection
-- community
 - kindness
+- human connection
+- selflessness
 heroImageAlt: Two hands exchanging a small gift, warm light in the background
-seoOptimizedAt: '2026-07-02'
+seoOptimizedAt: '2026-11-29'
 ---
 
 A small one about giving when you didn't really feel like it. And about what it shows you when you do.
