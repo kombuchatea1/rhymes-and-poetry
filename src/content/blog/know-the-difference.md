@@ -1,5 +1,5 @@
 ---
-title: 'Know the Difference: A Poem on Love vs. Obsession'
+title: 'Know the Difference: A Poem on Love and Obsession'
 description: A reflective poem on love vs. obsession — the hard-earned skill of telling
   real love from the things that wear its name, and what it costs to learn.
 pubDate: 2021-09-22
@@ -10,9 +10,10 @@ tags:
 - obsession
 - relationships
 - reflective poem
-- love-loss
+- toxic love
+- heartbreak
 heroImageAlt: Two hands almost touching, symbolizing the line between love and obsession
-seoOptimizedAt: '2026-07-03'
+seoOptimizedAt: '2026-12-01'
 ---
 
 Some lessons you can only learn from the inside. This one took me too long. Sharing in case it shortens the road for someone else.
