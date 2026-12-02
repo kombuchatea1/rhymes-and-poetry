@@ -1,7 +1,7 @@
 ---
-title: 'Where We Need to Go: A Poem on Growing Apart'
-description: A poem on growing apart from someone you love — when the want is mutual
-  but the pace isn't, and neither answer feels right.
+title: 'Where We Need to Go: A Poem About Growing Apart'
+description: A poem about growing apart from someone you love — when the wanting is
+  mutual but the pace isn't, and no answer quite feels right.
 pubDate: 2021-10-12
 heroImage: /images/blog/where-we-need-to-go.jpg
 category: love-loss
@@ -10,9 +10,10 @@ tags:
 - growing apart
 - relationships
 - personal growth
-- reflective verse
+- drifting apart
+- reflective poem
 heroImageAlt: Two figures walking separate paths through an open landscape
-seoOptimizedAt: '2026-07-04'
+seoOptimizedAt: '2026-12-02'
 ---
 
 One of the harder pieces. About the love that wants more for both of you and isn't sure what to do when *more* doesn't show up symmetrically.
