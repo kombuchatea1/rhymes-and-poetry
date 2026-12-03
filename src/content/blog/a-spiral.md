@@ -1,5 +1,5 @@
 ---
-title: 'A Spiral: A Poem on Love and Emotional Cycles'
+title: 'A Spiral: A Love Poem on Emotional Cycles'
 description: A poem on the love that doubles as a wound — the emotional cycle that
   pulls you back in, repeating, until it becomes the spiral itself.
 pubDate: 2021-10-14
@@ -11,10 +11,9 @@ tags:
 - emotional cycles
 - toxic love
 - reflective poem
-- love-loss
 heroImageAlt: A blurred spiral pattern evoking emotional cycles and the disorienting
   pull of painful love
-seoOptimizedAt: '2026-07-05'
+seoOptimizedAt: '2026-12-03'
 ---
 
 Some loves are gentle. Some are spirals. This one's about the second kind.
