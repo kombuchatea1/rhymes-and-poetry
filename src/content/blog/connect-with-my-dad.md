@@ -1,5 +1,5 @@
 ---
-title: 'Connect with My Dad: A Poem About Music and Family'
+title: 'Connect with My Dad: A Poem on Music and Family'
 description: A poem about reconnecting with a father through music — finding the keys,
   finding the song, and finding your way back before it's too late.
 pubDate: 2021-12-04
@@ -9,12 +9,12 @@ tags:
 - father poem
 - music
 - family
-- love-loss
 - reflective poem
 - connection
+- father-daughter poem
 heroImageAlt: Piano keys in soft light, evoking music as a bridge between a child
   and their father
-seoOptimizedAt: '2026-07-08'
+seoOptimizedAt: '2026-12-06'
 ---
 
 Some doors take a long time to open. Music opened one for me, and what I found behind it was my dad.
