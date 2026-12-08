@@ -1,5 +1,5 @@
 ---
-title: 'A Sliver of Light: A Poem on Hope and Resilience'
+title: 'A Sliver of Light: A Poem About Hope and Resilience'
 description: A reflective poem on hope and resilience — for the seasons that go on
   too long, and the small sliver of light that shows up anyway.
 pubDate: 2021-12-08
@@ -8,12 +8,12 @@ category: reflections
 tags:
 - hope
 - resilience
-- reflective poem
+- healing
 - nature
 - storms
-- healing
+- reflective verse
 heroImageAlt: A single beam of light breaking through dark storm clouds
-seoOptimizedAt: '2026-07-09'
+seoOptimizedAt: '2026-12-08'
 ---
 
 For the seasons that go on too long. The poem promises nothing about timing. It just promises that the light eventually arrives.
