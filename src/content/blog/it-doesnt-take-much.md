@@ -1,5 +1,5 @@
 ---
-title: 'It Doesn''t Take Much: A Poem on Childhood and Wonder'
+title: 'It Doesn''t Take Much: A Poem About Childhood Wonder'
 description: A reflective poem on childhood wonder and the small things kids still
   know — and what it costs us, as adults, to remember them.
 pubDate: 2022-01-04
@@ -8,12 +8,12 @@ category: community
 tags:
 - childhood
 - wonder
-- reflective poem
 - innocence
-- community
+- reflective poem
 - short poem
+- nostalgia
 heroImageAlt: A child playing a simple outdoor game, light and carefree
-seoOptimizedAt: '2026-07-10'
+seoOptimizedAt: '2026-12-08'
 ---
 
 A piece for the small things. Inspired by every kid I've ever watched, and the version of me that used to know what they still know.
