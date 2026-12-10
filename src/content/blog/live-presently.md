@@ -1,7 +1,7 @@
 ---
-title: 'Live Presently: A Haiku on Mindfulness and the Moment'
-description: Three lines for the moment that's still happening — before it becomes
-  the memory you wish you'd been more in.
+title: 'Live Presently: A Mindfulness Haiku on the Present Moment'
+description: A mindfulness haiku on the present moment — three lines to read, then
+  look up, before this becomes the memory you wish you'd noticed.
 pubDate: 2022-01-08
 heroImage: /images/blog/live-presently.jpg
 category: reflections
@@ -9,11 +9,11 @@ tags:
 - haiku
 - mindfulness
 - present moment
+- awareness
 - reflective verse
-- short poem
 heroImageAlt: Soft natural light falling on an open moment — an image evoking stillness
   and presence
-seoOptimizedAt: '2026-07-11'
+seoOptimizedAt: '2026-12-10'
 ---
 
 A small one. Read it. Then look up.
