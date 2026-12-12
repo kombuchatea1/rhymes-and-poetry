@@ -1,20 +1,20 @@
 ---
-title: 'Imagine Yourself a Pilot: A Poem on Resilience'
-description: An extended metaphor poem on resilience and navigating life's storms
-  — when the only path forward is the one you chart through turbulence.
+title: 'Imagine Yourself a Pilot: A Resilience Poem'
+description: An extended metaphor poem on resilience — navigating life's storms, charting
+  your own course, and finding the courage to fly through turbulence.
 pubDate: 2022-02-08
 heroImage: /images/blog/imagine-yourself-a-pilot.jpg
 category: reflections
 tags:
-- extended metaphor
 - resilience
+- extended metaphor
 - reflective poem
-- storms
 - inner strength
-- journey
+- storms
+- hope
 heroImageAlt: A lone pilot flying through stormy skies, a metaphor for navigating
   life's turbulence
-seoOptimizedAt: '2026-07-13'
+seoOptimizedAt: '2026-12-12'
 ---
 
 A long one. Sometimes the best way to talk about a thing is to talk about something else that has the same shape.
