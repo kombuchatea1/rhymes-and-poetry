@@ -1,5 +1,5 @@
 ---
-title: 'Delicate Soul: A Poem on Feeling Everything Deeply'
+title: 'Delicate Soul: A Poem for the Deeply Sensitive'
 description: A poem for the deeply feeling soul — every emotion at full volume, every
   word absorbed. A quiet ask to be handled with care.
 pubDate: 2022-02-14
@@ -7,14 +7,14 @@ heroImage: /images/blog/delicate-soul.jpg
 category: reflections
 tags:
 - emotional sensitivity
-- reflective poem
+- highly sensitive person
 - empathy
-- self-expression
+- reflective poem
 - feelings
-- reflective verse
+- self-expression
 heroImageAlt: A soft, close-up image evoking emotional depth and sensitivity — light
   filtering through a delicate surface
-seoOptimizedAt: '2026-07-14'
+seoOptimizedAt: '2026-12-13'
 ---
 
 Some people experience the world at a baseline. Others are tuned a little higher — every signal lands harder, every wave feels more like weather. This poem is from one of those.
