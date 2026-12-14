@@ -10,11 +10,10 @@ tags:
 - beginner's mind
 - mindfulness
 - self-discovery
-- reflective verse
 - humility
 heroImageAlt: A single leaf resting on still water, evoking stillness and beginner's
   mind
-seoOptimizedAt: '2026-07-15'
+seoOptimizedAt: '2026-12-14'
 ---
 
 A haiku. About the only honest stance toward the work of figuring out a self.
