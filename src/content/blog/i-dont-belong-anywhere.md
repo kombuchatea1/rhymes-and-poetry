@@ -1,5 +1,5 @@
 ---
-title: 'I Don''t Belong Anywhere: A Poem on Loneliness'
+title: 'I Don''t Belong Anywhere: A Poem About Loneliness'
 description: A short poem on loneliness and belonging — four lines for the strange
   ache of feeling connected to many people and at home in none of them.
 pubDate: 2022-03-09
@@ -8,13 +8,13 @@ category: reflections
 tags:
 - loneliness
 - belonging
-- reflective poem
 - short poem
 - isolation
-- emotions
+- reflective verse
+- four-line poem
 heroImageAlt: A solitary figure standing apart from a warm, blurred crowd — evoking
   the feeling of connection without belonging
-seoOptimizedAt: '2026-07-16'
+seoOptimizedAt: '2026-12-15'
 ---
 
 A small piece. The kind of thought you don't always say out loud.
