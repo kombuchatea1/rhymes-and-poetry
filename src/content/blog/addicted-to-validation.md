@@ -1,5 +1,5 @@
 ---
-title: 'Addicted to Validation: A Poem on Seeking Approval'
+title: 'Addicted to Validation: A Poem About Seeking Approval'
 description: A reflective poem on the quiet addiction of seeking approval — and the
   long, honest road of learning to trust what you already know inside.
 pubDate: 2022-04-22
@@ -9,11 +9,12 @@ tags:
 - reflective poem
 - self-worth
 - seeking approval
+- validation
 - emotional wellness
 - inner voice
 heroImageAlt: A solitary figure reflected in still water, evoking the search for self-worth
   beyond others' approval
-seoOptimizedAt: '2026-07-18'
+seoOptimizedAt: '2026-12-16'
 ---
 
 Validation is one of those quiet addictions that doesn't show up in the data. You don't notice the dependence until you go a week without it and realize how much of your weather depends on someone else's reflection of you.
