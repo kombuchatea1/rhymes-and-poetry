@@ -1,5 +1,5 @@
 ---
-title: 'Drenched in Sweat: A Poem About Nightmares and Fear'
+title: 'Drenched in Sweat: A Nightmare Poem About Fear'
 description: A reflective poem about nightmares and fear — the 3am dream that shows
   you what you've been carrying, and the small choice of what to do next.
 pubDate: 2022-05-09
@@ -8,13 +8,13 @@ category: reflections
 tags:
 - nightmare poem
 - fear
+- anxiety
 - sleeplessness
 - reflective poem
-- anxiety
-- 3am
+- 3am poem
 heroImageAlt: A dark bedroom at 3am, sheets tangled, suggesting a restless night after
   a vivid nightmare
-seoOptimizedAt: '2026-07-19'
+seoOptimizedAt: '2026-12-17'
 ---
 
 A bad dream is sometimes a small mercy. It shows you the shape of a fear you'd been carrying without knowing. This is from one of those nights.
