@@ -1,8 +1,7 @@
 ---
-title: Did We Have the Choice? A Poem on Free Will and Fate
+title: Did We Have the Choice? A Free Will and Fate Poem
 description: A reflective poem on free will and fate — tumbling down the rabbit hole
-  of cause and effect, and the unsettling question of whether we ever really chose
-  any of it.
+  of cause and effect, and whether we ever truly chose any of it.
 pubDate: 2022-05-30
 heroImage: /images/blog/did-we-have-the-choice.jpg
 category: reflections
@@ -10,12 +9,12 @@ tags:
 - free will
 - fate
 - existential
-- reflective poem
+- philosophy
 - choice
-- cause and effect
+- reflective poem
 heroImageAlt: A figure descending into a dark spiral tunnel, evoking the feeling of
   falling down a rabbit hole
-seoOptimizedAt: '2026-07-20'
+seoOptimizedAt: '2026-12-18'
 ---
 
 Every now and then a thought arrives that won't let you finish whatever else you were doing. This was one of those.
