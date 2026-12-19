@@ -1,5 +1,5 @@
 ---
-title: 'Eu Ainda Choro: A Bilingual Haiku on Love and Grief'
+title: 'Eu Ainda Choro: A Bilingual Portuguese Haiku on Grief'
 description: A bilingual haiku in Portuguese and English — three lines on the heart
   that holds love and grief in the same hand, and why that capacity matters.
 pubDate: 2022-06-14
@@ -8,13 +8,13 @@ category: love-loss
 tags:
 - haiku
 - bilingual poem
-- love
 - grief
 - portuguese
+- love
 - emotional resilience
 heroImageAlt: Soft light falling on an open hand, evoking love, grief, and the act
   of still feeling
-seoOptimizedAt: '2026-07-21'
+seoOptimizedAt: '2026-12-19'
 ---
 
 Another small one in two languages. Different shape, same root.
