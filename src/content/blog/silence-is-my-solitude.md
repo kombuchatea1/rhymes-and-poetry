@@ -1,5 +1,5 @@
 ---
-title: 'Silence Is My Solitude: A Poem on Quiet and Peace'
+title: 'Silence Is My Solitude: A Poem About Quiet and Peace'
 description: A reflective poem on silence and solitude — for the quiet that gets mistaken
   for sadness, and the small peace of choosing to let it be misread.
 pubDate: 2022-06-18
@@ -8,11 +8,12 @@ category: reflections
 tags:
 - solitude
 - silence
-- reflective poem
 - peace
 - inner life
+- reflective verse
+- mindfulness
 heroImageAlt: A quiet, softly lit space suggesting stillness and solitude
-seoOptimizedAt: '2026-07-22'
+seoOptimizedAt: '2026-12-20'
 ---
 
 People worry when you go quiet. Sometimes they should. Sometimes they shouldn't. This is for the times they shouldn't.
