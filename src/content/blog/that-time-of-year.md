@@ -1,9 +1,18 @@
 ---
-title: "That Time of Year"
-description: "A short Christmas poem about holiday nostalgia, the magic of childhood, and how two simple words remind us of what's important in life."
-pubDate: "2026-12-21"
+title: 'That Time of Year: A Short Christmas Poem'
+description: A short Christmas poem on holiday nostalgia, the memories we carry into
+  the season, and what we really mean when we say Merry Christmas.
+pubDate: '2026-12-21'
 heroImage: /images/blog/that-time-of-year.jpg
-category: "reflections"
+category: reflections
+tags:
+- christmas poem
+- holiday nostalgia
+- reflective poem
+- seasonal poem
+- short poem
+heroImageAlt: Warm holiday lights glowing softly against a winter evening sky
+seoOptimizedAt: '2026-12-22'
 ---
 
 The holidays bring a little bit of everything: the good, the hard, and the memories in between. This poem is about that mix, and what we're really saying when we wish someone a Merry Christmas.
